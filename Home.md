@@ -38,5 +38,9 @@ Clicking on the playlist cover will show them the playlist in Spotify.
 Finally, the user can navigate to the "Results" page, which shows them five previously generated playlists. They can follow these links to Spotify and listen.
 <img width="1291" alt="results custom" src="https://user-images.githubusercontent.com/64052858/224815071-b914a20c-d18a-479d-bbca-936e31fa2b75.png">
 
+## Errors and Troubleshooting
+<img width="1440" alt="error" src="https://user-images.githubusercontent.com/64052858/224816389-d1919bb7-a370-46da-8f85-11674b4657bb.png">
+If any errors are encountered, please make sure that we have whitelisted your account and all parameters are valid. If the issue persists, contact our team so we may remedy the errors.
+
 ## Logging Out
 The user can log out by clicking "Log Out" in the bottom right corner. After doing so, they will be redirected to the Login page.
